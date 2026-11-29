@@ -38,7 +38,7 @@ function BottomNav({ active = "home", onHome, onPayment }) {
   );
 }
 
-function Home({ goPayment, onHome }) {
+function Home({ goPayment, onHome, goVA, goUnavailable }) {
   return (
     <>
       <Header />
@@ -71,6 +71,23 @@ function Home({ goPayment, onHome }) {
           </button>
         </section>
 
+        <section className="scenario-panel" aria-label="Demo skenario Virtual Account">
+          <div className="scenario-panel-heading">
+            <strong>Coba Skenario Virtual Account</strong>
+            <p>Lihat perbedaan alur ketika VA tersedia dan ketika VA tidak tersedia.</p>
+          </div>
+          <div className="scenario-buttons">
+            <button className="scenario-button scenario-available" onClick={goVA}>
+              <strong>✓ VA Tersedia</strong>
+              <span>Lihat informasi dan konfirmasi VA simulasi.</span>
+            </button>
+            <button className="scenario-button scenario-unavailable" onClick={goUnavailable}>
+              <strong>! VA Tidak Tersedia</strong>
+              <span>Lihat penjelasan dan pilihan metode alternatif.</span>
+            </button>
+          </div>
+        </section>
+
         <section className="savings-section">
           <h2>Banyak cara menabung di Aladin</h2>
           <div className="saving-card"><div><strong>Ala Deposito</strong><p>Informasi produk simpanan</p></div><span>▣</span></div>
@@ -94,6 +111,10 @@ function PaymentMethods({ go, onBack, onHome, onQRIS }) {
           <div><Icon>ϟ</Icon><span>PLN</span></div>
           <div><Icon>▤</Icon><span>E-Commerce</span></div>
           <div><Icon>▦</Icon><span>E-Wallet</span></div>
+        </div>
+        <div className="scenario-shortcut">
+          <div><strong>Ingin melihat skenario VA tidak tersedia?</strong><span>Contoh kondisi dan metode pembayaran alternatif.</span></div>
+          <button onClick={() => go("unavailable")}>Lihat Skenario <span aria-hidden="true">›</span></button>
         </div>
         <h2 className="section-title">Pembayaran E-Commerce</h2>
         <button className="method-card featured" onClick={() => go("va")}>
@@ -249,13 +270,13 @@ export default function App() {
 
   let view;
   switch(screen) {
-    case "home": view = <Home goPayment={openPayments} onHome={goHome} />; break;
+    case "home": view = <Home goPayment={openPayments} onHome={goHome} goVA={() => go("va")} goUnavailable={() => go("unavailable")} />; break;
     case "payment": view = <PaymentMethods go={go} onBack={back} onHome={goHome} onQRIS={openPayments} />; break;
     case "va": view = <VirtualAccount go={go} onBack={back} onHome={goHome} onQRIS={openPayments} />; break;
     case "confirm": view = <Confirmation onBack={back} onFinish={finish} onHome={goHome} onQRIS={openPayments} />; break;
     case "unavailable": view = <Unavailable go={go} onBack={back} onHome={goHome} onQRIS={openPayments} />; break;
     case "alternatives": view = <Alternatives onBack={back} onHome={goHome} onQRIS={openPayments} />; break;
-    default: view = <Home goPayment={openPayments} onHome={goHome} />;
+    default: view = <Home goPayment={openPayments} onHome={goHome} goVA={() => go("va")} goUnavailable={() => go("unavailable")} />;
   }
 
   return <div className="app-shell">{view}{notice && <div className="global-feedback" role="status">{notice}<button onClick={() => setNotice("")} aria-label="Tutup">×</button></div>}</div>;
