@@ -261,3 +261,13 @@ Project diwujudkan sebagai aplikasi frontend berbasis React dan Vite. Bagian ini
 | Backend dan integrasi layanan bank | Belum termasuk dalam ruang lingkup. |
 | Pengujian pengguna formal | Belum dilaksanakan; perlu dilakukan pada tahap evaluasi berikutnya. |
 
+
+
+## 17. Berkas PHP dan Database Demo
+
+Repository ini juga menyertakan source PHP/MySQL sebagai komponen demonstrasi lokal:
+- `backend-php/`: endpoint PHP untuk membaca daftar metode pembayaran contoh dan skenario VA tersedia/tidak tersedia.
+- `database/aladin_ux_demo.sql`: skema dan seed data simulasi.
+- [Petunjuk setup PHP Demo API](backend-php/README.md).
+
+**Batasan:** website publik GitHub Pages tetap menjalankan frontend React + Vite. GitHub Pages tidak mengeksekusi PHP. Source PHP ini belum di-host publik dan belum diintegrasikan dengan frontend React. API hanya mengembalikan data dummy, bukan memproses pembayaran. Koneksi MySQL perlu dijalankan dan diverifikasi pada lingkungan lokal/server yang memiliki MySQL/MariaDB.
