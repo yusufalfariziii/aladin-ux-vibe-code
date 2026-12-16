@@ -1,6 +1,8 @@
 > **Repository PRD Only — Aladin UX**  
 > Aplikasi web: [Buka deployment](https://yusufalfariziii.github.io/aladin-ux-vibe-code/)  
-> Source code aplikasi: [apps/web/](apps/web/)  
+> Source code frontend: [apps/web/](apps/web/)  
+> PHP demo API: [backend-php/](backend-php/)  
+> Database demo: [database/](database/)  
 > Change log: [changelog.md](changelog.md)
 
 ---
