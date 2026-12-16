@@ -3,7 +3,7 @@
 > Source code frontend: [apps/web/](apps/web/)  
 > PHP demo API: [backend-php/](backend-php/)  
 > Database demo: [database/](database/)  
-> Change log: [changelog.md](changelog.md)
+> Change log: [Changelog.md](Changelog.md)
 
 ---
 

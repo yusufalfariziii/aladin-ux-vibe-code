@@ -1,5 +1,10 @@
 # Changelog — PRD Only
 
+## [1.2.1] — 2026-12-16
+### Changed
+- Updated README navigation to use the required `Changelog.md` filename.
+- Clarified the frontend, PHP demo API, and MySQL demo database locations.
+
 ## [1.2.0] — 2026-12-16
 ### Added
 - Added PHP demo API source under `backend-php/` for sample payment methods and VA scenarios.
