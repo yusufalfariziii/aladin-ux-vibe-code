@@ -8,7 +8,7 @@ function Header({ title, subtitle, onBack, showBack = false }) {
   return (
     <header className="app-header">
       <div className="status-row"><span>09.41</span><span>▮▮▮　◉　▰</span></div>
-      <div className="prototype-version-label">PROTOTYPE A · PRD ONLY</div>
+      <div className="prototype-version-label">PROTOTYPE A</div>
       <div className="brand-row">
         <span className="brand">Aladin</span>
         <div className="header-actions" aria-label="Akun dan notifikasi"><span>♧</span><span>♙</span></div>
