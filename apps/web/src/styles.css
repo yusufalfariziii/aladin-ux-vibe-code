@@ -110,3 +110,5 @@ button:focus-visible{outline:3px solid #f4b400;outline-offset:3px}
 .scenario-shortcut span{font-size:10px;line-height:1.4;color:var(--muted)}
 .scenario-shortcut button{flex:0 0 auto;border:0;border-radius:10px;padding:10px 12px;background:#bf2929;color:#fff;font-size:11px;font-weight:800}
 @media(max-width:380px){.scenario-buttons{grid-template-columns:1fr}.scenario-button{min-height:70px}.scenario-shortcut{align-items:flex-start;flex-direction:column}.scenario-shortcut button{width:100%}}
+
+.prototype-version-label{display:inline-flex;align-items:center;margin-top:8px;padding:5px 9px;border:1px solid #9fc3f2;border-radius:999px;background:#0c438e;color:#eff6ff;font-size:9px;font-weight:850;letter-spacing:.65px}
